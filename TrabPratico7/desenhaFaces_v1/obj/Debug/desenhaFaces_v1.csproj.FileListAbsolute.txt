@@ -1,0 +1,77 @@
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe.config
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\metodosMatriz3D.dll
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Form1.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Properties.Resources.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.GenerateResource.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CopyComplete
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe.config
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\metodosMatriz3D.dll
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Form1.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Properties.Resources.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.GenerateResource.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CopyComplete
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\working\CG\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe.config
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\bin\Debug\metodosMatriz3D.dll
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Form1.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Properties.Resources.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.GenerateResource.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CopyComplete
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe.config
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\bin\Debug\metodosMatriz3D.dll
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Form1.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Properties.Resources.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.GenerateResource.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CopyComplete
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v1_1\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe.config
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.pdb
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\metodosMatriz3D.dll
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.AssemblyReference.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.SuggestedBindingRedirects.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Form1.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Properties.Resources.resources
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.GenerateResource.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CoreCompileInputs.cache
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CopyComplete
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.exe
+C:\Users\user\OneDrive - Instituto Politécnico de Viana do Castelo\Desktop\Praticas\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.pdb
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe.config
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.exe
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\desenhaFaces_v1.pdb
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\bin\Debug\metodosMatriz3D.dll
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csprojAssemblyReference.cache
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Form1.resources
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.Properties.Resources.resources
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.GenerateResource.cache
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CoreCompileInputs.cache
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.csproj.CopyComplete
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.exe
+C:\Users\João Miranda\source\repos\CG\desenhaFaces_v2\desenhaFaces_v1\obj\Debug\desenhaFaces_v1.pdb
